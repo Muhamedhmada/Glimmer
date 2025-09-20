@@ -1,0 +1,38 @@
+/* static style */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --main-color:#1E3231;
+  --third-color:white;
+  --fourth-color:#F0E5D3;
+}
+ul{
+  list-style: none;
+}
+a{
+  color: var(--third-color);
+  text-decoration: none;
+}
+input , button{
+  border: 0;
+  outline: 0;
+}
+.container{
+  padding: 20px;
+}
+.content{
+  width: 80%;
+  margin: auto;
+}
+body{
+  text-align: right;
+  direction: rtl;
+  font-family: 'Harmattan';
+  /* overflow: hidden; */
+}
+
+
+/* sponser animations */
